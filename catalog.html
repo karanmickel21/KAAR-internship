@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>KAAR LibTrack - Book Catalog</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet"
+href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css">
+
+</head>
+
+<body>
+
+<div class="sidebar">
+
+<div class="logo-section">
+<img src="assets/logo.png" class="logo">
+</div>
+
+<nav>
+
+<a href="index.html">
+<i class="ti ti-home"></i>
+Home
+</a>
+
+<a class="active">
+<i class="ti ti-books"></i>
+Book Catalog
+</a>
+
+<a>
+<i class="ti ti-users"></i>
+Students
+</a>
+
+<a>
+<i class="ti ti-transfer"></i>
+Issue & Return
+</a>
+
+<a>
+<i class="ti ti-report"></i>
+Reports
+</a>
+
+<a>
+<i class="ti ti-layout-dashboard"></i>
+Dashboard
+</a>
+
+</nav>
+
+</div>
+
+<div class="main">
+
+<header>
+
+<div class="search-box">
+<input
+type="text"
+placeholder="Search Books..."
+onkeyup="searchBook(this.value)">
+<i class="ti ti-search"></i>
+</div>
+
+<div class="profile">
+<span>Karan (Admin)</span>
+</div>
+
+</header>
+
+<div class="catalog-header">
+
+<h1>Book Catalog Management</h1>
+
+<button class="add-btn">
+<i class="ti ti-plus"></i>
+Add New Book
+</button>
+
+</div>
+
+<div class="catalog-form">
+
+<input type="text" id="title" placeholder="Book Title">
+
+<input type="text" id="author" placeholder="Author">
+
+<input type="text" id="isbn" placeholder="ISBN">
+
+<select id="category">
+<option>ECE</option>
+<option>CSE</option>
+<option>IT</option>
+<option>EEE</option>
+<option>MECH</option>
+</select>
+
+<select id="status">
+<option>Available</option>
+<option>Issued</option>
+</select>
+
+<input type="text" id="image"
+placeholder="Book Image Name">
+
+<button onclick="addBook()">
+Add Book
+</button>
+
+</div>
+
+<div class="book-table">
+
+<table>
+
+<thead>
+
+<tr>
+<th>ID</th>
+<th>Title</th>
+<th>Author</th>
+<th>Category</th>
+<th>ISBN</th>
+<th>Status</th>
+<th>Actions</th>
+</tr>
+
+</thead>
+
+<tbody id="bookTable">
+
+<tr>
+<td>1</td>
+<td>Rich Dad Poor Dad</td>
+<td>Robert Kiyosaki</td>
+<td>IT</td>
+<td>9781612680194</td>
+<td class="available">Available</td>
+<td>
+<button class="edit-btn">Edit</button>
+<button class="delete-btn">Delete</button>
+</td>
+</tr>
+
+<tr>
+<td>2</td>
+<td>Digital Electronics</td>
+<td>Morris Mano</td>
+<td>ECE</td>
+<td>9780132543033</td>
+<td class="issued">Issued</td>
+<td>
+<button class="edit-btn">Edit</button>
+<button class="delete-btn">Delete</button>
+</td>
+</tr>
+
+<tr>
+<td>3</td>
+<td>DBMS</td>
+<td>Ramakrishnan</td>
+<td>CSE</td>
+<td>9780072465631</td>
+<td class="available">Available</td>
+<td>
+<button class="edit-btn">Edit</button>
+<button class="delete-btn">Delete</button>
+</td>
+</tr>
+
+</tbody>
+
+</table>
+
+</div>
+
+</div>
+
+</body>
+</html>
